@@ -1,0 +1,102 @@
+BÀI TẬP 01: PHÂN TÍCH YÊU CẦU NGHIỆP VỤ MỞ TÀI KHOẢN NGÂN HÀNG TRỰC TUYẾN (eKYC)
+================================================================================
+
+FILE 01: DANH SÁCH PROMPT ĐÃ SỬ DỤNG
+================================================================================
+
+PROMPT 1: THIẾT LẬP VAI TRÒ (ROLE-PLAYING)
+-------------------------------------------
+Bạn là một Senior Business Analyst có 10 năm kinh nghiệm trong lĩnh vực FinTech và Ngân hàng số. Bạn có chuyên môn sâu về:
+- Quy trình KYC (Know Your Customer) và eKYC (Electronic Know Your Customer)
+- Các quy định của Ngân hàng Nhà nước Việt Nam về mở tài khoản trực tuyến
+- Thiết kế hệ thống ngân hàng số với tiêu chí "Zero manual operation"
+- Phân tích yêu cầu nghiệp vụ, chuyển đổi thành User Story và Use Case
+
+Nhiệm vụ của bạn: Phân tích hệ thống eKYC cho ABC Bank dựa trên tình huống nghiệp vụ được cung cấp.
+
+
+PROMPT 2: PHÂN TÍCH HỆ THỐNG - PHẦN 1 (ACTORS & BUSINESS FLOW)
+-----------------------------------------------------------------
+Dựa trên tình huống nghiệp vụ sau:
+"Ngân hàng số ABC Bank đang muốn số hóa hoàn toàn quy trình mở thẻ. Thay vì ra quầy, khách hàng có thể mở tài khoản thông qua quy trình eKYC (Electronic Know Your Customer). Luồng cơ bản: Khách hàng tải app -> Đăng ký thông tin cơ bản -> Chụp ảnh 2 mặt CCCD -> Quét khuôn mặt (Liveness check) -> Hệ thống đối chiếu dữ liệu -> Cấp số tài khoản tự động nếu hợp lệ. Mục tiêu cốt lõi của ngân hàng là 'Zero manual operation' – giảm thiểu tối đa sự can thiệp của giao dịch viên."
+
+Hãy phân tích và trả về:
+1. Actors (Các tác nhân tham gia hệ thống): Liệt kê tất cả các tác nhân, bao gồm cả tác nhân chính và phụ, kèm theo mô tả ngắn về vai trò của họ.
+
+2. Business Flow (Luồng nghiệp vụ từng bước): Mô tả chi tiết quy trình eKYC theo từng bước, bao gồm cả các luồng chính (happy path) và các luồng ngoại lệ (exception flow).
+
+
+PROMPT 3: PHÂN TÍCH HỆ THỐNG - PHẦN 2 (FUNCTIONAL REQUIREMENTS)
+-----------------------------------------------------------------
+Tiếp tục phân tích hệ thống eKYC của ABC Bank, hãy xác định và liệt kê:
+Functional Requirements (Yêu cầu chức năng):
+- Yêu cầu về đăng ký và xác thực người dùng
+- Yêu cầu về thu thập và xác minh CCCD
+- Yêu cầu về Liveness check (kiểm tra sống)
+- Yêu cầu về đối chiếu dữ liệu
+- Yêu cầu về cấp tài khoản tự động
+- Yêu cầu về quản lý hồ sơ và lịch sử giao dịch
+- Các yêu cầu chức năng khác cần thiết
+
+Mỗi yêu cầu cần có định dạng: FR-[ID]: [Mô tả chi tiết]
+
+
+PROMPT 4: PHÂN TÍCH HỆ THỐNG - PHẦN 3 (NON-FUNCTIONAL REQUIREMENTS)
+-----------------------------------------------------------------------
+Tiếp tục phân tích hệ thống eKYC của ABC Bank, hãy xác định và liệt kê:
+Non-Functional Requirements (Yêu cầu phi chức năng):
+- Yêu cầu về bảo mật (Security)
+- Yêu cầu về hiệu năng (Performance)
+- Yêu cầu về độ tin cậy (Reliability)
+- Yêu cầu về khả năng mở rộng (Scalability)
+- Yêu cầu về tính sẵn sàng (Availability)
+- Yêu cầu về trải nghiệm người dùng (Usability)
+- Yêu cầu về tuân thủ quy định (Compliance)
+
+Mỗi yêu cầu cần có định dạng: NFR-[ID]: [Mô tả chi tiết]
+
+
+PROMPT 5: PHÂN TÍCH HỆ THỐNG - PHẦN 4 (ASSUMPTIONS & BUSINESS RULES)
+-----------------------------------------------------------------------
+Tiếp tục phân tích hệ thống eKYC của ABC Bank, hãy xác định và liệt kê:
+Assumptions (Giả định): Các giả định về môi trường, dữ liệu, công nghệ, người dùng...
+
+Business Rules (Quy tắc nghiệp vụ của ngân hàng):
+- Quy tắc về độ tuổi khách hàng
+- Quy tắc về loại giấy tờ tùy thân được chấp nhận
+- Quy tắc về thời gian xử lý
+- Quy tắc về giới hạn giao dịch ban đầu
+- Quy tắc về từ chối/phê duyệt
+- Các quy tắc nghiệp vụ khác
+
+Mỗi quy tắc cần có định dạng: BR-[ID]: [Mô tả chi tiết]
+
+
+PROMPT 6: CHUYỂN ĐỔI ARTIFACTS - USER STORIES
+-----------------------------------------------
+Dựa trên các phân tích trước đó (Actors, Business Flow, Functional Requirements, Non-Functional Requirements, Business Rules), hãy tạo danh sách User Story theo chuẩn:
+"As a [role], I want to [action], so that [benefit]"
+
+Mỗi User Story cần có:
+- ID: US-[ID]
+- Title: Tiêu đề ngắn gọn
+- Description: Mô tả theo chuẩn As a... I want... So that...
+- Acceptance Criteria: Tiêu chí chấp nhận (dạng checklist)
+- Priority: High/Medium/Low
+
+
+PROMPT 7: CHUYỂN ĐỔI ARTIFACTS - USE CASES
+-------------------------------------------
+Dựa trên các phân tích trước đó, hãy tạo danh sách Use Case cho hệ thống eKYC. Mỗi Use Case cần có:
+- ID: UC-[ID]
+- Name: Tên Use Case
+- Actor: Tác nhân tham gia
+- Description: Mô tả ngắn
+- Pre-conditions: Điều kiện tiên quyết
+- Main Flow: Luồng chính từng bước
+- Alternative Flows: Các luồng thay thế
+- Post-conditions: Điều kiện sau khi hoàn thành
+
+================================================================================
+KẾT THÚC FILE PROMPTS
+================================================================================
